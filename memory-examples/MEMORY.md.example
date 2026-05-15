@@ -1,0 +1,4 @@
+- [User role](user_role.md) — Senior Go dev, new to React side of main repo
+- [Testing — real DB for integration](feedback_testing.md) — never mock the DB in integration tests
+- [Auth rewrite](project_migration.md) — compliance-driven, deadline 2026-06-30
+- [Linear INGEST](reference_linear.md) — pipeline bugs / ingestion incidents

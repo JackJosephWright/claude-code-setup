@@ -1,0 +1,3 @@
+# Don't accidentally check in actual memory contents — only examples
+memory/
+projects/
