@@ -1,4 +1,4 @@
-# Think Before Coding
+﻿# Think Before Coding
 
 Don't assume. Don't hide confusion. Surface tradeoffs.
 
@@ -47,3 +47,17 @@ Exception: inside code or markdown that's being written *into* a file
 conventions of the surrounding context — relative paths and `file:line`
 references are fine there. The rule is about what you say *to the
 user*, not what you write into artifacts.
+
+**Tier:** harness - Jack's own working apparatus. Nothing deploys, nobody downstream depends on it, and it is never "done".
+
+**Read first:**
+- `~/code/pfister-notes/projects/claude-code-setup.md` - why, decisions, blockers.
+
+**Hard rules:**
+1. No credentials in git.
+2. Low ceremony by design - no contracts, no deploy gates, no stakeholder review. Change it freely.
+3. But this is NOT exploration. It is maintained indefinitely and it is load-bearing for how Jack works, so don't leave it broken and don't treat its contents as disposable.
+4. If anyone other than Jack starts depending on it, re-tier to `tool` (a deliverable) or `substrate` (shared platform) - those carry rules this one deliberately does not.
+
+**Tier set** 2026-08-17 to `harness`. Personal Claude Code configuration. Publish-once artifact, no downstream consumer.
+
